@@ -1,0 +1,73 @@
+#include <Wire.h>
+#include <Adafruit_PWMServoDriver.h>
+
+Adafruit_PWMServoDriver pwm(0x40);
+
+const uint8_t NUM_SERVOS = 7;  // Updated to 7 servos
+const uint8_t CH[NUM_SERVOS] = {0,1,2,3,4,5,6};
+
+// <<< Set your desired angles here (0..180) >>>
+const uint8_t TARGET[NUM_SERVOS] = {90, 90, 180, 0, 0, 0, 90};  // Updated for 7 servos
+
+const float SERVO_FREQ = 50.0f;
+uint16_t US_MIN[NUM_SERVOS] = {600,600,600,600,600,600,600};
+uint16_t US_MAX[NUM_SERVOS] = {2400,2400,2400,2400,2400,2400,2400};
+
+// Loop control variables for the last 5 servos (indices 2-6)
+const uint8_t LOOP_START_SERVO = 2;
+const uint8_t LOOP_COUNT = 5;
+uint8_t loopAngles[5] = {0, 45, 90, 135, 180};  // Angles to cycle through
+uint8_t currentAngleIndex = 0;
+unsigned long lastMoveTime = 0;
+const unsigned long MOVE_INTERVAL = 1000;  // Move every 1000ms (1 second)
+
+static inline uint16_t usToCount(uint16_t us) {
+  float counts = (us * 4096.0f * SERVO_FREQ) / 1000000.0f;
+  if (counts < 0) counts = 0;
+  if (counts > 4095) counts = 4095;
+  return (uint16_t)(counts + 0.5f);
+}
+
+static inline float mapf(float x, float in_min, float in_max, float out_min, float out_max) {
+  return (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min;
+}
+
+void setAngle(uint8_t idx, int deg) {
+  if (idx >= NUM_SERVOS) return;
+  deg = constrain(deg, 0, 180);
+  float usf = mapf((float)deg, 0.0f, 180.0f, (float)US_MIN[idx], (float)US_MAX[idx]);
+  uint16_t pulse = usToCount((uint16_t)(usf + 0.5f));
+  pwm.setPWM(CH[idx], 0, pulse);
+}
+
+void setup() {
+  Wire.begin();
+  pwm.begin();
+  // pwm.setOscillatorFrequency(27000000); // uncomment if needed for your board
+  pwm.setPWMFreq(SERVO_FREQ);
+  delay(10);
+
+  // Set initial positions for all servos
+  for (uint8_t i = 0; i < NUM_SERVOS; i++) {
+    setAngle(i, TARGET[i]);
+  }
+  
+  lastMoveTime = millis();
+}
+
+void loop() {
+  unsigned long currentTime = millis();
+  
+  // Check if it's time to move the looping servos
+  if (currentTime - lastMoveTime >= MOVE_INTERVAL) {
+    // Move to next angle in the sequence
+    currentAngleIndex = (currentAngleIndex + 1) % 5;  // Cycle through 0-4
+    
+    // Apply the current angle to all looping servos (servos 2-6)
+    for (uint8_t i = 0; i < LOOP_COUNT; i++) {
+      setAngle(LOOP_START_SERVO + i, loopAngles[currentAngleIndex]);
+    }
+    
+    lastMoveTime = currentTime;
+  }
+}

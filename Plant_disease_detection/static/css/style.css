@@ -1,0 +1,155 @@
+/* Main Styles */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* Camera Feed Styles */
+.camera-feed {
+    max-height: 480px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    display: none;
+}
+
+.camera-placeholder {
+    height: 480px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9ecef;
+    border-radius: 4px;
+    color: #6c757d;
+}
+
+.camera-placeholder i {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Results Styles */
+.result-header {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#predictionResult {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #212529;
+}
+
+.confidence-bar-container {
+    margin-top: 10px;
+}
+
+.confidence-label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Disease Info Styles */
+#diseaseInfo {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#diseaseInfo h6 {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #495057;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 1rem 1.25rem;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #4361ee;
+    border-color: #4361ee;
+}
+
+.btn-primary:hover {
+    background-color: #3a56d4;
+    border-color: #3a56d4;
+}
+
+.btn-danger {
+    background-color: #ef476f;
+    border-color: #ef476f;
+}
+
+.btn-success {
+    background-color: #06d6a0;
+    border-color: #06d6a0;
+}
+
+.btn-success:hover {
+    background-color: #05c091;
+    border-color: #05c091;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .camera-feed, .camera-placeholder {
+        height: 320px;
+    }
+    
+    .card-header {
+        padding: 0.75rem 1rem;
+    }
+    
+    h1 {
+        font-size: 1.75rem;
+    }
+    
+    .lead {
+        font-size: 1rem;
+    }
+}
+
+/* Disease Status Colors */
+.healthy {
+    color: #06d6a0;
+}
+
+.diseased {
+    color: #ef476f;
+}
+
+/* Loading Indicator */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #4361ee;
+    animation: spin 1s ease-in-out infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

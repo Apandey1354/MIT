@@ -1,0 +1,85 @@
+const byte ROPin = 2;
+const byte DIPin = 3;
+const byte DEPin = 7;
+const byte REPin = 8;
+
+#include <SoftwareSerial.h>
+SoftwareSerial max485Serial(ROPin, DIPin);
+
+// Request frames (NPK + 4 environmental params)
+const byte moisture[] = {0x01,0x03,0x00,0x12,0x00,0x01,0x24,0x0F};
+const byte temp[]     = {0x01,0x03,0x00,0x13,0x00,0x01,0x75,0xCF};
+const byte ec[]       = {0x01,0x03,0x00,0x15,0x00,0x01,0x95,0xCE};
+const byte ph[]       = {0x01,0x03,0x00,0x06,0x00,0x01,0x64,0x0B};
+const byte nitro[]    = {0x01,0x03,0x00,0x1E,0x00,0x01,0xE4,0x0C};
+const byte phos[]     = {0x01,0x03,0x00,0x1F,0x00,0x01,0xB5,0xCC};
+const byte pota[]     = {0x01,0x03,0x00,0x20,0x00,0x01,0x85,0xC0};
+
+void setup() {
+  pinMode(REPin, OUTPUT);
+  pinMode(DEPin, OUTPUT);
+  Serial.begin(115200);
+  max485Serial.begin(9600);
+}
+
+int readSensor(const byte *cmd, byte len) {
+  // Switch to transmit
+  digitalWrite(DEPin, HIGH);
+  digitalWrite(REPin, HIGH);
+  delay(2);
+
+  // Send
+  max485Serial.write(cmd, len);
+  max485Serial.flush();
+
+  // Switch to receive
+  digitalWrite(DEPin, LOW);
+  digitalWrite(REPin, LOW);
+
+  byte resp[7];
+  byte idx = 0;
+  unsigned long start = millis();
+
+  while (idx < 7 && millis() - start < 1000) {
+    if (max485Serial.available()) {
+      resp[idx] = max485Serial.read();
+      idx++;
+    }
+  }
+
+  if (idx == 7 && resp[1] == 0x03) {
+    int value = (resp[3] << 8) | resp[4];
+    return value;
+  } else {
+    Serial.println("Timeout/Invalid response");
+    return -1;
+  }
+}
+
+void loop() {
+  int m = readSensor(moisture, sizeof(moisture));
+  delay(200);
+  int t = readSensor(temp, sizeof(temp));
+  delay(200);
+  int e = readSensor(ec, sizeof(ec));
+  delay(200);
+  int pHval = readSensor(ph, sizeof(ph));
+  delay(200);
+  int n = readSensor(nitro, sizeof(nitro));
+  delay(200);
+  int p = readSensor(phos, sizeof(phos));
+  delay(200);
+  int k = readSensor(pota, sizeof(pota));
+
+  Serial.println("------ Soil 7-in-1 Sensor ------");
+  if (m >= 0) { Serial.print("Moisture: "); Serial.print(m/10.0); Serial.println(" %RH"); }
+  if (t >= 0) { Serial.print("Temperature: "); Serial.print(t/10.0); Serial.println(" °C"); }
+  if (e >= 0) { Serial.print("EC: "); Serial.print(e); Serial.println(" uS/cm"); }
+  if (pHval >= 0) { Serial.print("pH: "); Serial.println(pHval/10.0); }
+  if (n >= 0) { Serial.print("Nitrogen: "); Serial.print(n); Serial.println(" mg/kg"); }
+  if (p >= 0) { Serial.print("Phosphorus: "); Serial.print(p); Serial.println(" mg/kg"); }
+  if (k >= 0) { Serial.print("Potassium: "); Serial.print(k); Serial.println(" mg/kg"); }
+  Serial.println("--------------------------------");
+
+  delay(1000); // 5s cycle
+}

@@ -1,0 +1,147 @@
+2025-08-26 16:40:59,808 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 16:40:59,808 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 16:40:59,914 - INFO - TTS engine initialized
+2025-08-26 16:41:00,349 - INFO - API components initialized
+2025-08-26 16:41:00,349 - INFO - Voice Assistant initialized successfully
+2025-08-26 16:41:00,457 - INFO - Audio stream started
+2025-08-26 16:41:06,903 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 16:41:06,904 - INFO - User said: Hey, how we doing?
+2025-08-26 16:41:08,193 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 16:41:20,380 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 16:41:20,382 - INFO - User said: What is the full form of NASA?
+2025-08-26 16:41:22,934 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 16:41:30,747 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 16:41:30,747 - WARNING - API call attempt 1 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 16:41:32,474 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 16:41:32,475 - WARNING - API call attempt 2 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 16:41:35,066 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 16:41:35,067 - WARNING - API call attempt 3 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 16:41:35,067 - ERROR - Transcription failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 16:41:35,302 - INFO - Audio stream stopped
+2025-08-26 17:22:59,716 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:22:59,717 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:22:59,905 - ERROR - Failed to initialize TTS: 'Config' object has no attribute 'tts_rate'
+2025-08-26 17:23:00,478 - INFO - API components initialized
+2025-08-26 17:23:00,478 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:23:00,685 - INFO - Audio stream started
+2025-08-26 17:23:04,201 - ERROR - Transcription failed: 'Config' object has no attribute 'max_retries'
+2025-08-26 17:23:04,256 - INFO - Audio stream stopped
+2025-08-26 17:23:15,620 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:23:15,620 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:23:15,715 - ERROR - Failed to initialize TTS: 'Config' object has no attribute 'tts_rate'
+2025-08-26 17:23:16,058 - INFO - API components initialized
+2025-08-26 17:23:16,058 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:23:16,159 - INFO - Audio stream started
+2025-08-26 17:23:19,619 - ERROR - Transcription failed: 'Config' object has no attribute 'max_retries'
+2025-08-26 17:23:19,676 - INFO - Audio stream stopped
+2025-08-26 17:26:26,585 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:26:26,586 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:26:26,682 - INFO - TTS engine initialized
+2025-08-26 17:26:27,038 - INFO - API components initialized
+2025-08-26 17:26:27,038 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:26:27,150 - INFO - Audio stream started
+2025-08-26 17:26:31,635 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:26:31,636 - INFO - User said: Hey, how are you?
+2025-08-26 17:26:32,599 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:02,614 - WARNING - TTS thread timeout
+2025-08-26 17:27:07,617 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:07,619 - INFO - User said: What is the full form of NASA?
+2025-08-26 17:27:08,558 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:08,564 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:27:11,503 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:11,504 - INFO - User said: you
+2025-08-26 17:27:12,228 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:12,236 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:27:14,646 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:14,647 - INFO - User said: So.
+2025-08-26 17:27:15,311 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:15,315 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:27:22,024 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:23,101 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:23,172 - INFO - Error in engine wikipedia: DDGSException("RuntimeError: RuntimeError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%E0%A4%8F%E0%A4%95%20%E0%A4%95%E0%A5%87%E0%A4%9C%20%E0%A4%A1%E0%A5%87%E0%A4%AC%20%E0%A4%8F%E0%A4%95%20%E0%A4%95%E0%A5%87%E0%A4%9C%20%E0%A4%AC%E0%A4%82%E0%A4%A6%20%E0%A4%97%E0%A4%B0%E0%A4%BE%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%B9%E0%A5%88): client error (Connect)\\n\\nCaused by:\\n    0: client error (Connect)\\n    1: dns error: No such host is known. (os error 11001)\\n    2: No such host is known. (os error 11001)')")
+2025-08-26 17:27:23,293 - INFO - response: https://www.bing.com/search?q=%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%A1%E0%A5%87%E0%A4%AC+%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%AC%E0%A4%82%E0%A4%A6+%E0%A4%97%E0%A4%B0%E0%A4%BE+%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82+%E0%A4%B9%E0%A5%88&pq=%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%A1%E0%A5%87%E0%A4%AC+%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%AC%E0%A4%82%E0%A4%A6+%E0%A4%97%E0%A4%B0%E0%A4%BE+%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82+%E0%A4%B9%E0%A5%88&cc=wt&filters=ex1%3A%22ez5_19961_20326%22 200
+2025-08-26 17:27:24,369 - INFO - response: https://search.brave.com/search?q=%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%A1%E0%A5%87%E0%A4%AC+%E0%A4%8F%E0%A4%95+%E0%A4%95%E0%A5%87%E0%A4%9C+%E0%A4%AC%E0%A4%82%E0%A4%A6+%E0%A4%97%E0%A4%B0%E0%A4%BE+%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82+%E0%A4%B9%E0%A5%88&source=web&tf=py 200
+2025-08-26 17:27:25,631 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:25,645 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:27:31,827 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:31,828 - INFO - User said: What is the full form of NASA?
+2025-08-26 17:27:32,478 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:32,484 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:27:39,385 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:27:41,037 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:41,133 - INFO - Error in engine wikipedia: DDGSException("RuntimeError: RuntimeError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MBC%20%EB%89%B4%EC%8A%A4%20%EC%9D%B4%EB%8D%95%EC%98%81): client error (Connect)\\n\\nCaused by:\\n    0: client error (Connect)\\n    1: dns error: No such host is known. (os error 11001)\\n    2: No such host is known. (os error 11001)')")
+2025-08-26 17:27:41,307 - INFO - response: https://search.yahoo.com/search;_ylt=yPieDBYPTlUgMgh7TYDnW8C_;_ylu=KxBjZqabDg_VpFE1F2EUjhsnp6ggrK1XtMXLDCgB8-CLBcI?p=MBC+%EB%89%B4%EC%8A%A4+%EC%9D%B4%EB%8D%95%EC%98%81&btf=y 200
+2025-08-26 17:27:42,024 - INFO - response: https://yandex.com/search/site/?text=MBC+%EB%89%B4%EC%8A%A4+%EC%9D%B4%EB%8D%95%EC%98%81&web=1&searchid=9791638 200
+2025-08-26 17:27:43,357 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:27:43,400 - ERROR - TTS playback error: run loop already started
+2025-08-26 17:29:03,977 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:29:03,977 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:29:04,111 - INFO - TTS engine initialized
+2025-08-26 17:29:04,481 - INFO - API components initialized
+2025-08-26 17:29:04,482 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:29:04,607 - INFO - Audio stream started
+2025-08-26 17:29:09,279 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:29:09,280 - INFO - User said: Hey, how are you?
+2025-08-26 17:29:10,231 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:29:10,248 - INFO - Speaking: I'm just a program, but I'm here to help you! What...
+2025-08-26 17:29:19,678 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:29:19,679 - INFO - User said: What is the full form of NASA?
+2025-08-26 17:29:20,583 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:29:20,599 - INFO - Speaking: NASA stands for the National Aeronautics and Space...
+2025-08-26 17:29:24,755 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 17:29:24,756 - WARNING - API call attempt 1 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 17:29:26,920 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 17:29:26,920 - WARNING - API call attempt 2 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 17:29:29,644 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 400 Bad Request"
+2025-08-26 17:29:29,645 - WARNING - API call attempt 3 failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 17:29:29,645 - ERROR - Transcription failed: Error code: 400 - {'error': {'message': 'Audio file is too short. Minimum audio length is 0.1 seconds.', 'type': 'invalid_request_error', 'param': 'file', 'code': 'audio_too_short'}}
+2025-08-26 17:29:29,896 - INFO - Audio stream stopped
+2025-08-26 17:35:03,628 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:35:03,629 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:35:03,733 - INFO - TTS engine initialized
+2025-08-26 17:35:04,099 - INFO - API components initialized
+2025-08-26 17:35:04,101 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:35:04,209 - INFO - Audio stream started
+2025-08-26 17:35:09,285 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:09,286 - INFO - User said: Hey, how we doing?
+2025-08-26 17:35:10,091 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:10,098 - INFO - Speaking: I'm here and ready to help! What do you need today...
+2025-08-26 17:35:18,280 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:18,281 - INFO - User said: What is the full form of NASA?
+2025-08-26 17:35:18,978 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:18,980 - INFO - Speaking: NASA stands for the National Aeronautics and Space...
+2025-08-26 17:35:28,205 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:28,206 - INFO - User said: Speak up
+2025-08-26 17:35:28,801 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:28,803 - INFO - Speaking: I'm here! How can I assist you today?...
+2025-08-26 17:35:42,528 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:42,529 - INFO - User said: Is she gone? Bro, why don't you speak? I don't like your voice!
+2025-08-26 17:35:43,743 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:43,751 - INFO - Speaking: I'm here to help! If you have a question or need i...
+2025-08-26 17:35:51,370 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:51,371 - INFO - User said: What's up
+2025-08-26 17:35:52,119 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:52,132 - INFO - Speaking: I'm here to help! What do you need assistance with...
+2025-08-26 17:35:57,069 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:35:57,070 - INFO - User said: MBC 뉴스 이덕영입니다.
+2025-08-26 17:35:58,087 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:35:58,136 - INFO - Error in engine wikipedia: DDGSException("RuntimeError: RuntimeError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=MBC%20%EB%89%B4%EC%8A%A4%20%EC%9D%B4%EB%8D%95%EC%98%81): client error (Connect)\\n\\nCaused by:\\n    0: client error (Connect)\\n    1: dns error: No such host is known. (os error 11001)\\n    2: No such host is known. (os error 11001)')")
+2025-08-26 17:35:58,440 - INFO - response: https://www.bing.com/search?q=MBC+%EB%89%B4%EC%8A%A4+%EC%9D%B4%EB%8D%95%EC%98%81&pq=MBC+%EB%89%B4%EC%8A%A4+%EC%9D%B4%EB%8D%95%EC%98%81&cc=wt&filters=ex1%3A%22ez5_19961_20326%22 200
+2025-08-26 17:35:58,446 - INFO - response: https://search.yahoo.com/search;_ylt=q-DGNqla3rcYLjO53_vkkOPT;_ylu=EWahyTGKecVN4FzlDjwxcjubccJHesHcrqTwv3YaspWkw3o?p=MBC+%EB%89%B4%EC%8A%A4+%EC%9D%B4%EB%8D%95%EC%98%81&btf=y 200
+2025-08-26 17:36:00,414 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:36:00,423 - INFO - Speaking: 이덕영 기자는 MBC 뉴스의 기자로 활동하고 있으며, 최근에는 한미 정상회담 관련 보도를 ...
+2025-08-26 17:36:03,741 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:36:03,742 - INFO - User said: you
+2025-08-26 17:36:04,395 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:36:04,407 - INFO - Speaking: I'm here to assist you with information and tasks....
+2025-08-26 17:36:05,787 - INFO - Audio stream stopped
+2025-08-26 17:39:11,049 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\apand\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-26 17:39:11,050 - INFO - Using writeable comtypes cache directory: 'C:\Users\apand\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-08-26 17:39:11,148 - INFO - TTS engine initialized
+2025-08-26 17:39:11,511 - INFO - API components initialized
+2025-08-26 17:39:11,511 - INFO - Voice Assistant initialized successfully
+2025-08-26 17:39:11,623 - INFO - Audio stream started
+2025-08-26 17:39:16,206 - INFO - HTTP Request: POST https://api.openai.com/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-08-26 17:39:16,207 - INFO - User said: Yo, what's up?
+2025-08-26 17:39:17,135 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-26 17:39:17,143 - INFO - Speaking: Hello! I'm here to help you with information or qu...
